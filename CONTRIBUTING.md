@@ -1,5 +1,7 @@
 # Contributing
 
+This repository follows the [HyperI contributing guide](https://github.com/hyperi-io/.github/blob/main/.github/CONTRIBUTING.md).
+
 ## Context
 
 Depth, and the reasoning behind the layout: [docs/architecture.md](docs/architecture.md).
