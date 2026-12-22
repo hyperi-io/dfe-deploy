@@ -3,6 +3,12 @@
 Rendered by CI and committed back at the end of a release -- do not edit by
 hand. Release notes also appear on the GitHub Releases page, one per tag.
 
+## [1.0.67](https://github.com/hyperi-io/dfe-deploy/compare/v1.0.66...v1.0.67) (2026-12-22)
+
+### Bug Fixes
+
+* **docs:** say dfe-deploy is a template to copy ([#76](https://github.com/hyperi-io/dfe-deploy/issues/76)) ([864cce1](https://github.com/hyperi-io/dfe-deploy/commit/864cce16114cc5aec19cb59f26afe786829c9814))
+
 ## [1.0.66](https://github.com/hyperi-io/dfe-deploy/compare/v1.0.65...v1.0.66) (2026-12-22)
 
 ### Bug Fixes
