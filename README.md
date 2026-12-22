@@ -2,6 +2,8 @@
 
 The template a DFE deployment's own git repo is seeded from.
 
+Each deployment copies it once and works on that copy independently, as [docs/architecture.md](docs/architecture.md) describes.
+
 [![License](https://img.shields.io/badge/license-BUSL--1.1-blue)](LICENSE)
 
 ## What it does

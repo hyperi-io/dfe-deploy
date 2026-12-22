@@ -3,6 +3,48 @@
 Rendered by CI and committed back at the end of a release -- do not edit by
 hand. Release notes also appear on the GitHub Releases page, one per tag.
 
+## [1.0.67](https://github.com/hyperi-io/dfe-deploy/compare/v1.0.66...v1.0.67) (2026-12-22)
+
+### Bug Fixes
+
+* **docs:** say dfe-deploy is a template to copy ([#76](https://github.com/hyperi-io/dfe-deploy/issues/76)) ([864cce1](https://github.com/hyperi-io/dfe-deploy/commit/864cce16114cc5aec19cb59f26afe786829c9814))
+
+## [1.0.66](https://github.com/hyperi-io/dfe-deploy/compare/v1.0.65...v1.0.66) (2026-12-22)
+
+### Bug Fixes
+
+* **pins:** pin new deployments to 2.2.6-rc.20 ([5b835ea](https://github.com/hyperi-io/dfe-deploy/commit/5b835ea41aed6a8687e9d23c13bd3a0ea32ab40f))
+
+## [1.0.65](https://github.com/hyperi-io/dfe-deploy/compare/v1.0.64...v1.0.65) (2026-12-22)
+
+### Bug Fixes
+
+* **pins:** pin new deployments to 2.2.6-rc.19 ([6dcc482](https://github.com/hyperi-io/dfe-deploy/commit/6dcc482eab1bae2993cd34b04975f6e5dbc62d1b))
+
+## [1.0.64](https://github.com/hyperi-io/dfe-deploy/compare/v1.0.63...v1.0.64) (2026-12-22)
+
+### Bug Fixes
+
+* **pins:** pin new deployments to 2.2.6-rc.18 ([6a6f303](https://github.com/hyperi-io/dfe-deploy/commit/6a6f303d8fda5a772dbfa8b4afa3afb489bb7d13))
+
+## [1.0.63](https://github.com/hyperi-io/dfe-deploy/compare/v1.0.62...v1.0.63) (2026-12-22)
+
+### Bug Fixes
+
+* **pins:** pin new deployments to 2.2.6-rc.17 ([80b8321](https://github.com/hyperi-io/dfe-deploy/commit/80b83211e53bf32cb8f5203dad2927426b5b35e3))
+
+## [1.0.62](https://github.com/hyperi-io/dfe-deploy/compare/v1.0.61...v1.0.62) (2026-12-22)
+
+### Bug Fixes
+
+* **pins:** pin new deployments to 2.2.6-rc.16 ([83c6fb8](https://github.com/hyperi-io/dfe-deploy/commit/83c6fb8b0bc13d18089289e5af3b6b3e61ac39f2))
+
+## [1.0.61](https://github.com/hyperi-io/dfe-deploy/compare/v1.0.60...v1.0.61) (2026-12-22)
+
+### Bug Fixes
+
+* **pins:** pin new deployments to 2.2.6-rc.15 ([3ebb0c0](https://github.com/hyperi-io/dfe-deploy/commit/3ebb0c02042adb02a28dfe0b5f900c19d2b97bf6))
+
 ## [1.0.60](https://github.com/hyperi-io/dfe-deploy/compare/v1.0.59...v1.0.60) (2026-12-22)
 
 ### Bug Fixes
