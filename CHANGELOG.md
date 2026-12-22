@@ -3,6 +3,12 @@
 Rendered by CI and committed back at the end of a release -- do not edit by
 hand. Release notes also appear on the GitHub Releases page, one per tag.
 
+## [1.0.65](https://github.com/hyperi-io/dfe-deploy/compare/v1.0.64...v1.0.65) (2026-12-22)
+
+### Bug Fixes
+
+* **pins:** pin new deployments to 2.2.6-rc.19 ([6dcc482](https://github.com/hyperi-io/dfe-deploy/commit/6dcc482eab1bae2993cd34b04975f6e5dbc62d1b))
+
 ## [1.0.64](https://github.com/hyperi-io/dfe-deploy/compare/v1.0.63...v1.0.64) (2026-12-22)
 
 ### Bug Fixes
