@@ -22,8 +22,8 @@ dfe-engine writes to this copy by commit, so the audit trail is its git history.
 
 Take a copy, never a fork. A fork of a public repo cannot be private, and base updates arrive through `pins.yaml`, never by merging template history. Three ways:
 
-1. GitHub "Use this template" or GitLab "new from template", for a fresh private repo with no upstream lineage.
-2. Clone at the release tag, remove `origin`, push to your remote.
+1. GitHub "Use this template", for a fresh private repo with no upstream lineage.
+2. Clone at the release tag, remove `origin`, push to your remote. This is the route for GitLab and any other forge.
 3. Leave the deploy repo unset and dfe-infra's bootstrap creates one in the bundled in-cluster Forgejo. That repo holds `sizing/` and a values file per app, not this template's files ([dfe-infra#13](https://github.com/hyperi-io/dfe-infra/issues/13)).
 
 Then check the governance files before the first commit:
